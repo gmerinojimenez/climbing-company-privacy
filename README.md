@@ -1,8 +1,8 @@
 # The Climbing Company — privacidad y soporte
 
-Web pública alojada en GitHub Pages.
+Web pública alojada en GitHub Pages, en español y en inglés.
 
-- Privacidad: https://gmerinojimenez.github.io/climbing-company-privacy/
-- Soporte: https://gmerinojimenez.github.io/climbing-company-privacy/support.html
+- Privacidad: https://gmerinojimenez.github.io/climbing-company-privacy/ ([inglés](https://gmerinojimenez.github.io/climbing-company-privacy/en/))
+- Soporte: https://gmerinojimenez.github.io/climbing-company-privacy/support.html ([inglés](https://gmerinojimenez.github.io/climbing-company-privacy/en/support.html))
 
-La política corresponde a la alpha sin SDK de analítica ni crash reporting. Actualizarla y revisar Seguridad de los datos de Google Play antes de incorporar estos servicios.
+La política cubre iOS y Android, los informes opcionales de uso (GameAnalytics) y de fallos (Sentry) y la compra dentro del juego. Si cambia lo que se envía (`docs/adr/0006-metricas-y-fallos.md` en el repositorio del juego), hay que actualizarla antes de publicar la versión, junto con Privacidad de la app (App Store) y Seguridad de los datos (Google Play).
